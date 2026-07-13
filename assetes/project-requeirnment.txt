@@ -1,0 +1,43 @@
+If you want to keep the project simple with only 5 pages, this structure looks professional and is easy to build:
+
+1. Home
+Hero Section
+School Overview
+Why Choose Our School
+Statistics
+Latest News
+Call-to-Action
+
+2. About
+School History
+Mission & Vision
+Principal's Message
+School Facilities
+
+3. Academics
+Academic Programs
+Departments
+Curriculum
+Class Schedule
+Extracurricular Activities
+
+4. Gallery
+Campus Photos
+Classroom Activities
+Sports Events
+Cultural Programs
+Achievements
+
+5. Contact
+Contact Information
+Contact Form
+Google Map
+Social Media Links
+
+FAQ
+Navigation Menu
+Home
+About
+Academics
+Gallery
+Contact
