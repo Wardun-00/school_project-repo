@@ -8,6 +8,8 @@
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <!-- flowbite connect cdn -->
  <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+ <!-- fontawsome cdn link -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-F/yRpRY8sctKzP7exU5PLGejwg/QtjDX6CIy/41nApe7JqdZgCcCzJTNq9Rcp/XwbeeTGillGevBakruY15pxA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
     <title>Home</title>
 </head>
@@ -31,7 +33,7 @@
   </div>
   <div id="item2" class="carousel-item w-full">
     <img
-      src="./assetes/images/uu-caro-2.jpg"
+      src="./assetes/images/uu-caro-4.webp"
       class="w-full" />
   </div>
   <div id="item3" class="carousel-item w-full">
@@ -41,7 +43,7 @@
   </div>
   <div id="item4" class="carousel-item w-full">
     <img
-      src="./assetes/images/uu-caro-4.webp"
+      src="./assetes/images/uu-caro-2.jpg"
       class="w-full" />
   </div>
 </div>
@@ -52,6 +54,105 @@
   <a href="#item4" class="btn btn-xs">4</a>
 </div>
          </section>
+
+         <!-- university Overview -->
+          <section class="mt-8">
+            <h1 class="text-center text-blue-600 font-bold text-3xl">University Overview</h1>
+
+            <!-- overview cards -->
+             <div class="grid grid-cols-1 md:grid-cols-4 gap-3 mt-6 max-w-screen-xl mx-auto justify-items-center">
+              <!-- card-1 -->
+              <div class="bg-neutral-primary-soft block w-full max-w-sm p-6 border border-default rounded-base shadow-xs">
+    <a href="#">
+        <img class="rounded-base" src="./assetes/images/uu-caro-3.webp" alt="" />
+    </a>
+    <a href="#">
+        <h5 class="mt-6 mb-2 text-2xl font-semibold tracking-tight text-heading">Streamlining your design process today.</h5>
+    </a>
+    <p class="mb-6 text-body">In today’s fast-paced digital landscape, fostering seamless collaboration among Developers and IT Operations.</p>
+    <!-- modals -->
+     <!-- Open the modal using ID.showModal() method -->
+<button class="btn" onclick="my_modal_1.showModal()">Read More  <svg class="w-4 h-4 ms-1.5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4"/></svg><i class="fa-solid fa-arrow-right"></i></button>
+<dialog id="my_modal_1" class="modal">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold">Streamlining your design process today.</h3>
+    <p class="py-4">Press ESC key or click outside to close</p>
+  </div>
+  <form method="dialog" class="modal-backdrop">
+    <button>close</button>
+  </form>
+</dialog>
+</div>
+
+      <!-- card-2 -->
+              <div class="bg-neutral-primary-soft block max-w-sm p-6 border border-default rounded-base shadow-xs">
+    <a href="#">
+        <img class="rounded-base" src="./assetes/images/uu-caro-3.webp" alt="" />
+    </a>
+    <a href="#">
+        <h5 class="mt-6 mb-2 text-2xl font-semibold tracking-tight text-heading">Streamlining your design process today.</h5>
+    </a>
+    <p class="mb-6 text-body">In today’s fast-paced digital landscape, fostering seamless collaboration among Developers and IT Operations.</p>
+ <!-- Open the modal using ID.showModal() method -->
+<button class="btn" onclick="my_modal_2.showModal()">Read More  <svg class="w-4 h-4 ms-1.5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4"/></svg></button>
+<dialog id="my_modal_2" class="modal">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold">Hello!</h3>
+    <p class="py-4">Press ESC key or click outside to close</p>
+  </div>
+  <form method="dialog" class="modal-backdrop">
+    <button>close</button>
+  </form>
+</dialog>
+</div>
+
+
+<!-- card-3 -->
+              <div class="bg-neutral-primary-soft block max-w-sm p-6 border border-default rounded-base shadow-xs">
+    <a href="#">
+        <img class="rounded-base" src="./assetes/images/uu-caro-3.webp" alt="" />
+    </a>
+    <a href="#">
+        <h5 class="mt-6 mb-2 text-2xl font-semibold tracking-tight text-heading">Streamlining your design process today.</h5>
+    </a>
+    <p class="mb-6 text-body">In today’s fast-paced digital landscape, fostering seamless collaboration among Developers and IT Operations.</p>
+   <button class="btn" onclick="my_modal_3.showModal()">Read More  <svg class="w-4 h-4 ms-1.5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4"/></svg></button>
+<dialog id="my_modal_3" class="modal">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold">Hello!</h3>
+    <p class="py-4">Press ESC key or click outside to close</p>
+  </div>
+  <form method="dialog" class="modal-backdrop">
+    <button>close</button>
+  </form>
+</dialog>
+</div>
+
+
+<!-- card-4 -->
+              <div class="bg-neutral-primary-soft block max-w-sm p-6 border border-default rounded-base shadow-xs">
+    <a href="#">
+        <img class="rounded-base" src="./assetes/images/uu-caro-3.webp" alt="" />
+    </a>
+    <a href="#">
+        <h5 class="mt-6 mb-2 text-2xl font-semibold tracking-tight text-heading">Streamlining your design process today.</h5>
+    </a>
+    <p class="mb-6 text-body">In today’s fast-paced digital landscape, fostering seamless collaboration among Developers and IT Operations.</p>
+   <button class="btn" onclick="my_modal_4.showModal()">Read More  <svg class="w-4 h-4 ms-1.5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4"/></svg></button>
+<dialog id="my_modal_4" class="modal">
+  <div class="modal-box">
+    <h3 class="text-lg font-bold">Hello!</h3>
+    <p class="py-4">Press ESC key or click outside to close</p>
+  </div>
+  <form method="dialog" class="modal-backdrop">
+    <button>close</button>
+  </form>
+</dialog>
+</div>
+
+             </div>
+          </section>
+
      </main>
 
 
