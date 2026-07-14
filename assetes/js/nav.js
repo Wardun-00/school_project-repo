@@ -15,8 +15,8 @@ const navbar = `
         <img class="w-8 h-8 rounded-full" src="/docs/images/people/profile-picture-5.jpg" alt="user photo">
       </button>
       <!-- Dropdown menu -->
-      <div class="z-50 hidden bg-neutral-primary-medium border border-default-medium rounded-base shadow-lg w-44" id="user-dropdown">
-        <div class="px-4 py-3 text-sm border-b border-default">
+      <div class="z-50 hidden bg-white border border-default-medium rounded-base shadow-lg w-44" id="user-dropdown">
+        <div class=" px-4 py-3 text-sm border-b border-default">
           <span class="block text-heading font-medium">Joseph McFall</span>
           <span class="block text-body truncate">name@flowbite.com</span>
         </div>

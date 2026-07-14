@@ -261,8 +261,150 @@
 
     </div>
 </section>
-           <!-- video -->
+           <!-- Latest News -->
+<section class="py-12 px-4">
+  <h1 class="text-center text-blue-600 font-bold text-3xl mb-10">
+    Latest News
+  </h1>
 
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="card bg-base-100 shadow-lg">
+        <figure class="overflow-hidden rounded-t-xl">
+          <img
+            src="./assetes/images/news-11.webp"
+            alt="News image"
+            class="w-full h-56 object-cover transition-transform duration-500 hover:scale-110"
+          />
+        </figure>
+
+        <div class="card-body text-center">
+          <h2 class="card-title justify-center">Campus Event</h2>
+          <p>
+            Stay updated with the latest campus events and university activities.
+          </p>
+
+          <div class="card-actions justify-center">
+            <button class="btn btn-primary" onclick="modal1.showModal()">
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <dialog id="modal1" class="modal">
+          <div class="modal-box max-w-3xl">
+            <h3 class="text-2xl font-bold text-center mb-4">Campus Event</h3>
+
+            <img
+              src="./assetes/images/news-11.webp"
+              class="w-full rounded-lg"
+              alt=""
+            />
+
+            <p class="mt-4">
+              Here you can write detailed information about this university news.
+            </p>
+          </div>
+
+          <form method="dialog" class="modal-backdrop">
+            <button>close</button>
+          </form>
+        </dialog>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card bg-base-100 shadow-lg">
+        <figure class="overflow-hidden rounded-t-xl">
+          <img
+            src="./assetes/images/news-2.jpg"
+            alt="News image"
+            class="w-full h-56 object-cover transition-transform duration-500 hover:scale-110"
+          />
+        </figure>
+
+        <div class="card-body text-center">
+          <h2 class="card-title justify-center">Academic News</h2>
+          <p>
+            Discover the latest academic announcements and achievements.
+          </p>
+
+          <div class="card-actions justify-center">
+            <button class="btn btn-primary" onclick="modal2.showModal()">
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <dialog id="modal2" class="modal">
+          <div class="modal-box max-w-3xl">
+            <h3 class="text-2xl font-bold text-center mb-4">Academic News</h3>
+
+            <img
+              src="./assetes/images/news-2.jpg"
+              class="w-full rounded-lg"
+              alt=""
+            />
+
+            <p class="mt-4">
+              Detailed academic news will appear here.
+            </p>
+          </div>
+
+          <form method="dialog" class="modal-backdrop">
+            <button>close</button>
+          </form>
+        </dialog>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card bg-base-100 shadow-lg">
+        <figure class="overflow-hidden rounded-t-xl">
+          <img
+            src="./assetes/images/news-3.jpg"
+            alt="News image"
+            class="w-full h-56 object-cover transition-transform duration-500 hover:scale-110"
+          />
+        </figure>
+
+        <div class="card-body text-center">
+          <h2 class="card-title justify-center">Research Update</h2>
+          <p>
+            Explore the latest research projects and university innovations.
+          </p>
+
+          <div class="card-actions justify-center">
+            <button class="btn btn-primary" onclick="modal3.showModal()">
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <dialog id="modal3" class="modal">
+          <div class="modal-box max-w-3xl">
+            <h3 class="text-2xl font-bold text-center mb-4">Research Update</h3>
+
+            <img
+              src="./assetes/images/news-3.jpg"
+              class="w-full rounded-lg"
+              alt=""
+            />
+
+            <p class="mt-4">
+              Detailed research information will appear here.
+            </p>
+          </div>
+
+          <form method="dialog" class="modal-backdrop">
+            <button>close</button>
+          </form>
+        </dialog>
+      </div>
+
+    </div>
+  </div>
+</section>
      </main>
 
 
